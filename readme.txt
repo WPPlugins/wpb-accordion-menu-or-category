@@ -1,9 +1,9 @@
 === WPB Accordion Menu - Elementor Accordion Menu - WooCommerce Category Accordion ===
 Contributors: wpbean
-Tags: menu, navigation, accordion, toggle, expand, collapse, collapsible, category, sidebar, woocommerce, vertical, widget, elementor
+Tags: accordion menu, category menu, woocommerce accordion
 Requires at least: 5.0
-Tested up to: 6.1.1
-Stable tag: 1.4.3
+Tested up to: 6.2.2
+Stable tag: 1.4.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -265,5 +265,9 @@ You need to change a little bit of CSS code for that. or You can get the pro ver
 
 = version 1.4.3 =
 * Tested with WooCommerce 7.0.0 and WordPress 6.0.2
+
+= version 1.4.4 =
+* Tested with WooCommerce 7.3.0 and WordPress 6.1.1
+* Tested with Elementor 3.10.2
 
 == Upgrade notice ==

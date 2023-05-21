@@ -38,7 +38,7 @@ class Wpb_Accordion_Menu extends Widget_Base {
 	 * @return string Widget title.
 	 */
 	public function get_title() {
-		return esc_html__( 'Accordion Menu', 'wpb-accordion-menu-or-category' );
+		return esc_html__( 'WPB Accordion Menu', 'wpb-accordion-menu-or-category' );
 	}
 
 	/**
@@ -116,7 +116,7 @@ class Wpb_Accordion_Menu extends Widget_Base {
 	 *
 	 * @access protected
 	 */
-	protected function _register_controls() {
+	protected function register_controls() {
 		$this->start_controls_section(
 			'section_content',
 			[

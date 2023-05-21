@@ -86,13 +86,14 @@ class WPB_WMCA_Elementor_Widgets {
 	 * @since 1.2.0
 	 * @access public
 	 */
-	public function register_widgets() {
+	public function register_widgets( $widgets_manager ) {
 		// Its is now safe to include Widgets files
 		$this->include_widgets_files();
 
 		// Register Widgets
-		\Elementor\Plugin::instance()->widgets_manager->register_widget_type( new Widgets\Wpb_Accordion_Categories() );
-		\Elementor\Plugin::instance()->widgets_manager->register_widget_type( new Widgets\Wpb_Accordion_Menu() );
+
+		$widgets_manager->register( new Widgets\Wpb_Accordion_Categories() );
+		$widgets_manager->register( new Widgets\Wpb_Accordion_Menu() );
 	}
 
 	/**
@@ -111,7 +112,7 @@ class WPB_WMCA_Elementor_Widgets {
 		add_action( 'elementor/frontend/after_register_styles', [ $this, 'widget_styles' ] );
 
 		// Register widgets
-		add_action( 'elementor/widgets/widgets_registered', [ $this, 'register_widgets' ] );
+		add_action( 'elementor/widgets/register', [ $this, 'register_widgets' ] );
 	}
 }
 

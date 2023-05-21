@@ -21,7 +21,7 @@ if ( !function_exists('wpb_wmca_category_shortcode_function') ):
 		extract(shortcode_atts(array(
 			'taxonomy' 		=> 'category',
 			'orderby' 		=> 'name',
-			'order' 		=> 'ASC',
+			'order' 			=> 'ASC',
 			'show_count' 	=> 'no', // yes
 			'hide_empty' 	=> 'yes', // no
 			'icon' 			=> '+',
