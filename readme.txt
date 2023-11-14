@@ -1,13 +1,13 @@
 === WPB Accordion Menu - Elementor Accordion Menu - WooCommerce Category Accordion ===
-Contributors: wpbean
-Tags: accordion menu, category menu, woocommerce accordion
+Contributors: wpbean, imranwpb
+Tags: accordion menu, category menu, woocommerce accordion, Accordion, navigation, hamburger, woocommerce accordion menu, category accordion, elementor collapse menu, collapsible menu, multi level accordion
 Requires at least: 5.0
-Tested up to: 6.2.2
-Stable tag: 1.4.4
+Tested up to: 6.4.1
+Stable tag: 1.4.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-An accordion menu could be a very highly handy component for your WordPress sites. Present more content without adding lengthy scrolling.
+The WordPress accordion menu plugin makes it easy to show custom menus and categories. Best for showing a WooCommerce accordion menu.
 
 == Description ==
 
@@ -17,7 +17,7 @@ For your website, you might be searching for an accordion menu or an accordion c
 
 An accordion could be a highly useful feature for a website, particularly one with a big number of menus and submenus or a significant number of categories and subcategories.
 
->[DEMO](http://demo2.wpbean.com/?page_id=103)  |  [Support](https://wpbean.com/support/)  |  [Buy PRO Version](https://cutt.ly/BIBH7bg)  |  [Documentation](https://wordpress.org/plugins/wpb-accordion-menu-or-category/#installation)
+>[DEMO](https://accordion.wpbean.com/)  |  [Support](https://wpbean.com/support/)  |  [Buy PRO Version](https://wpbean.com/downloads/wpb-accordion-menu-category-pro/?utm_content=WPB+Accordion+Menu+Pro&utm_campaign=repository&utm_medium=desc-link&utm_source=WordPress)  |  [Documentation](https://wordpress.org/plugins/wpb-accordion-menu-or-category/#installation)
 
 ### What are the Benefits of Using the WPB Accordion Menu plugin?
 
@@ -33,13 +33,17 @@ Menus and categories can both be shown in a modern-looking accordion. To improve
 
 It is extremely well-optimized for WooCommerce and other eCommerce platforms. It can quickly convert a big number of product categories into a modern-looking responsive collapsible menu accordion.
 
+### WooCommerce Sidebar Category Accordion
+
+It's a good idea to make it simple for your customers to navigate between several levels of product categories, whether they're viewing your shop's front page or a product detail page. In that respect, this plugin may be indispensable.
+
 ### WAccordion Menu Elementor Addon
 
 It offers total support for Elementor and Elementor Pro. It has two distinct custom accordion widgets for displaying the accordion menu and category.
 
 ### Pro Version Video Documentation:
 
-https://www.youtube.com/watch?v=K3sjZeHHbK4&feature=youtu.be
+https://www.youtube.com/watch?v=BIGa3PKhPuU
 
 ### Plugin Features
 
@@ -57,44 +61,47 @@ https://www.youtube.com/watch?v=K3sjZeHHbK4&feature=youtu.be
 
 ### Pro Version Features
 
-* Widgets for displaying any custom taxonomy (categories) or menu.
-* There are five preconfigured accordion skins.
-* Color adjustment is available in the options.
+* Showing any custom taxonomy or menu in the accordion.
+* Showing the accordion with the Hamburger menu.
+* Showing the accordion in off-canvas sidebar.
+* Five different predefined skins for accordion.
+* Color typography and spacing customization option in settings.
+* Advanced accordion shortcode builder.
+* Elementor widget, Gutenberg block, widget, and shortcode for showing the accordions.
 * WooCommerce product categories and tags support.
-* The auto-expand first-level parent items can be enabled or disabled.
-* Feature for keeping chosen menu items expanded.
-* Feature for keeping current menu/category items expanded.
-* Custom icon picker for both the menu and the category items.
-* Upload an icon in PNG or SVG format.
-* Priority Support.
+* Showing posts/custom post types in the category accordion as a child item.
+* Auto open first-level parent category or menu.
+* Feature for keeping open selected menu items accordion.
+* Feature for keeping open the current menu or category accordion.
+* Custom icon picker both for menus and categories.
+* PNG icon upload feature for categories.
+* FontAwesome and Themify icons are included.
 
-
-### Different Skins For Accordion Menu:
-
-* **<a href="http://demo2.wpbean.com/wpb-category-accordion-or-menu/?skin=material_design" title="Accordion Material Design">Accordion Material Design</a>**
-* **<a href="http://demo2.wpbean.com/wpb-category-accordion-or-menu/?skin=transparent" title="Accordion Transparent">Accordion Transparent</a>**
-* **<a href="http://demo2.wpbean.com/wpb-category-accordion-or-menu/?skin=minimal" title="Accordion Minimal">Accordion Minimal</a>**
-* **<a href="http://demo2.wpbean.com/wpb-category-accordion-or-menu/?skin=flat_design" title="Accordion Flat Design">Accordion Flat Design</a>**
-* **<a href="http://demo2.wpbean.com/wpb-category-accordion-or-menu/?skin=dark" title="Accordion Dark">Accordion Dark</a>**
 
 
 ### Tested with the Following Themes
 
+* Astra
+* Ocean WP
+* Hestia
+* StudioPress
+* Hello Elementor
 * Divi
 * Storefront
-* Betheme
-* Enfold
 * Flatsome
-* Shopkeeper
 * Avada
-* Kallyas
-* Salient
 * The7
-* Hestia
-* Ocean WP
-* Astra
-* Hello Elementor
 
+### Tested with the Following Page Builders
+
+* Gutenberg
+* Elementor & Elementor Pro
+* Divi
+* WPBakery
+* Visual Composer
+* Beaver Builder
+* Oxygen
+* GeneratePress
 
 == Installation ==
 
@@ -106,9 +113,18 @@ https://www.youtube.com/watch?v=K3sjZeHHbK4&feature=youtu.be
 
 
 
-### Category shortcode example
+### Category accordion shortcode example
 
 `[wpb_category_accordion taxonomy="category" orderby="name" order="ASC" show_count="no" hide_empty="yes" icon="+" accordion="no"]`
+
+### WooCommerce accordion menu showing product categories shortcode example
+
+`[wpb_category_accordion taxonomy="product_cat" orderby="name" order="ASC" show_count="no" hide_empty="yes" icon="+" accordion="no"]`
+
+### WooCommerce accordion menu showing product tags shortcode example
+
+`[wpb_category_accordion taxonomy="product_tag" orderby="name" order="ASC" show_count="no" hide_empty="yes" icon="+" accordion="no"]`
+
 
 **Options**: 
 
@@ -145,21 +161,28 @@ https://www.youtube.com/watch?v=K3sjZeHHbK4&feature=youtu.be
 
 == Frequently asked questions ==
 
+= Can the WooCommerce product categories be displayed in the accordion? =
+Almost any custom taxonomy items can be shown in this accordion. The taxonomy options are where you'll specify whether you want WooCommerce categories or tags. More information can be found in the manual's setup section.
 
-= Is it compatible with the Elementor? =
-Yes, it is. We have two custom Elementor widgets for showing the menu and categories accordion on the Elementor page.
+= Is it possible to use this plugin to make an Elementor collapse menu? =
+Of course you can. To display the menu and categories accordion on Elementor, we developed two special widgets.
 
-= How can I change the background colors? =
-You need to change a little bit of CSS code for that. or You can get the pro version, which comes with settings for color and background change.
+= Does this plugin allow us to make a Divi accordion menu? =
+Our accordion menu shortcodes can be added to the Divi builder to make it visible.
+
+= Where do I find the option to alter the color scheme? =
+The paid version provides full customization options for the background colors.
+
+= How about a multi-level, accordion-style menu? =
+Our accordion menu can have as many levels as you'd like.
 
 
 == Screenshots ==
-1. Category Accordion.
-2. Menu Accordion with Icons.
+1. WooCommerce product category accordion.
+2. Multi level accordion menu with icons.
 3. Elementor widget for category accordion.
 4. Elementor widgets.
 5. Custom widget ( Pro version only ).
-
 
 
 == Changelog ==
@@ -269,5 +292,9 @@ You need to change a little bit of CSS code for that. or You can get the pro ver
 = version 1.4.4 =
 * Tested with WooCommerce 7.3.0 and WordPress 6.1.1
 * Tested with Elementor 3.10.2
+
+= version 1.4.5 =
+* Accordion plus icon spacing issue fixed.
+
 
 == Upgrade notice ==

@@ -95,7 +95,7 @@ class WPB_WCMA_Category_Walker extends Walker_Category {
 function wpb_wmca_pro_discount_admin_notice() {
     $user_id = get_current_user_id();
     if ( !get_user_meta( $user_id, 'wpb_wmca_pro_discount_dismissed' ) ){
-        printf('<div class="wpb-fp-discount-notice updated" style="padding: 30px 20px;border-left-color: #27ae60;border-left-width: 5px;margin-top: 20px;"><p style="font-size: 18px;line-height: 32px">%s <a target="_blank" href="%s">%s</a>! %s <b>%s</b></p><a href="%s">%s</a></div>', esc_html__( 'Get a 10% exclusive discount on the premium version of the', 'wpb-accordion-menu-or-category' ), 'https://wpbean.com/downloads/wpb-accordion-menu-category-pro/', esc_html__( 'WPB Accordion Menu or Category', 'wpb-accordion-menu-or-category' ), esc_html__( 'Use discount code - ', 'wpb-accordion-menu-or-category' ), '10PERCENTOFF', esc_url( add_query_arg( 'wpb-wmca-pro-discount-admin-notice-dismissed', 'true' ) ), esc_html__( 'Dismiss', 'wpb-accordion-menu-or-category' ));
+        printf('<div class="wpb-fp-discount-notice updated" style="padding: 30px 20px;border-left-color: #27ae60;border-left-width: 5px;margin-top: 20px;"><p style="font-size: 18px;line-height: 32px">%s <a target="_blank" href="%s">%s</a>! %s <b>%s</b></p><a href="%s">%s</a></div>', esc_html__( 'Get a 10% exclusive discount on the premium version of the', 'wpb-accordion-menu-or-category' ), 'https://wpbean.com/downloads/wpb-accordion-menu-category-pro/?utm_content=WPB+Accordion+Menu+Pro&utm_campaign=adminlink&utm_medium=discount-notie&utm_source=FreeVersion', esc_html__( 'WPB Accordion Menu or Category', 'wpb-accordion-menu-or-category' ), esc_html__( 'Use discount code - ', 'wpb-accordion-menu-or-category' ), '10PERCENTOFF', esc_url( add_query_arg( 'wpb-wmca-pro-discount-admin-notice-dismissed', 'true' ) ), esc_html__( 'Dismiss', 'wpb-accordion-menu-or-category' ));
     }
 }
 
@@ -131,23 +131,24 @@ function wpb_wmca_add_dashboard_widgets() {
 
 function wpb_wmca_pro_features_dashboard_widget_render() {
     ?>
-    <ul class="wpb-wmca-dash-widget-feature">
-		<li><span class="dashicons dashicons-yes-alt"></span>Showing any custom taxonomy or menu in the Accordion.</li>
-		<li><span class="dashicons dashicons-yes-alt"></span>Custom widgets for menu and category Accordion.</li>
+	<ul class="wpb-wmca-dash-widget-feature">
+		<li><span class="dashicons dashicons-yes-alt"></span>Showing any custom taxonomy or menu in the accordion.</li>
+		<li><span class="dashicons dashicons-yes-alt"></span>Showing the accordion with the Hamburger menu.</li>
 		<li><span class="dashicons dashicons-yes-alt"></span>Five different predefined skins for accordion.</li>
-		<li><span class="dashicons dashicons-yes-alt"></span>Color customization option in settings.</li>
+		<li><span class="dashicons dashicons-yes-alt"></span>Color typography and spacing customization option in settings.</li>
+		<li><span class="dashicons dashicons-yes-alt"></span>Elementor widget, Gutenberg block, widget, and shortcode for showing the accordions.</li>
 		<li><span class="dashicons dashicons-yes-alt"></span>WooCommerce product categories and tags support.</li>
-		<li><span class="dashicons dashicons-yes-alt"></span>Showing posts/custom post types in category accordion as child item.</li>
-		<li><span class="dashicons dashicons-yes-alt"></span>Auto open first level parent category or menu.</li>
-		<li><span class="dashicons dashicons-yes-alt"></span>Feature for keep open selected menu items accordion.</li>
-		<li><span class="dashicons dashicons-yes-alt"></span>Feature for keep open current menu or category accordion.</li>
-		<li><span class="dashicons dashicons-yes-alt"></span>Custom icon picker both for menu &amp; categories.</li>
-		<li><span class="dashicons dashicons-yes-alt"></span>PNG icons upload feature for categories.</li>
-		<li><span class="dashicons dashicons-yes-alt"></span>FontAwesome and Themify icons included.</li>
+		<li><span class="dashicons dashicons-yes-alt"></span>Showing posts/custom post types in the category accordion as a child item.</li>
+		<li><span class="dashicons dashicons-yes-alt"></span>Auto open first-level parent category or menu.</li>
+		<li><span class="dashicons dashicons-yes-alt"></span>Feature for keeping open selected menu items accordion.</li>
+		<li><span class="dashicons dashicons-yes-alt"></span>Feature for keeping open the current menu or category accordion.</li>
+		<li><span class="dashicons dashicons-yes-alt"></span>Custom icon picker both for menus and categories.</li>
+		<li><span class="dashicons dashicons-yes-alt"></span>PNG icon upload feature for categories.</li>
+		<li><span class="dashicons dashicons-yes-alt"></span>FontAwesome and Themify icons are included.</li>
 	</ul>
 	<div class="wpb-wmca-dash-widget-upgrade-btns">
-		<a class="wpb-wmca-dash-widget-btn wpb-wmca-dash-widget-upgrade-btn" href="https://wpbean.com/downloads/wpb-accordion-menu-category-pro/" target="_blank">Upgrade to Pro</a>
-		<a class="wpb-wmca-dash-widget-btn wpb-wmca-dash-widget-demo-btn" href="http://demo2.wpbean.com/?page_id=103" target="_blank">Live Demo</a>
+		<a class="wpb-wmca-dash-widget-btn wpb-wmca-dash-widget-upgrade-btn" href="https://wpbean.com/downloads/wpb-accordion-menu-category-pro/?utm_content=WPB+Accordion+Menu+Pro&utm_campaign=adminlink&utm_medium=dash-widget&utm_source=FreeVersion" target="_blank">Upgrade to Pro</a>
+		<a class="wpb-wmca-dash-widget-btn wpb-wmca-dash-widget-demo-btn" href="https://accordion.wpbean.com/" target="_blank">Live Demo</a>
 	</div>
 	<style>
 		.wpb-wmca-dash-widget-btn {

@@ -1,10 +1,9 @@
 <?php
-
 /**
  * Plugin Name:       WPB Accordion Menu or Category
  * Plugin URI:        https://wpbean.com/downloads/wpb-accordion-menu-category-pro/
  * Description:       WPB Accordion Menu or Category Plugin allow you to show WordPress menu or any category accordion with submenu / subcategory support. Specially optimized for WooCommerce or any other ecommerce categories. It's responsive and modern flat design.
- * Version:           1.4.4
+ * Version:           1.4.5
  * Author:            wpbean
  * Author URI:        https://wpbean.com/
  * License:           GPL-2.0+
@@ -56,8 +55,7 @@ function wpb_wmca_plugin_actions( $links ) {
 
 	$links[] = '<a href="https://wordpress.org/plugins/wpb-accordion-menu-or-category/#installation" target="_blank">'. esc_html__('Documentation', 'wpb-accordion-menu-or-category') .'</a>';
 	$links[] = '<a href="https://wpbean.com/support/" target="_blank">'. esc_html__('Support', 'wpb-accordion-menu-or-category') .'</a>';
-
-	$links[] = '<a href="https://wpbean.com/downloads/wpb-accordion-menu-category-pro/" target="_blank" style="color: #39b54a; font-weight: 700;">'. esc_html__('Go Pro', 'wpb-accordion-menu-or-category') .'</a>';
+	$links[] = '<a href="https://wpbean.com/downloads/wpb-accordion-menu-category-pro/?utm_content=WPB+Accordion+Menu+Pro&utm_campaign=adminlink&utm_medium=action-link&utm_source=FreeVersion" target="_blank" style="color: #39b54a; font-weight: 700;">'. esc_html__('Go Pro', 'wpb-accordion-menu-or-category') .'</a>';
 	
 	return $links;
 }
