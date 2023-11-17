@@ -3,7 +3,7 @@
  * Plugin Name:       WPB Accordion Menu or Category
  * Plugin URI:        https://wpbean.com/downloads/wpb-accordion-menu-category-pro/
  * Description:       WPB Accordion Menu or Category Plugin allow you to show WordPress menu or any category accordion with submenu / subcategory support. Specially optimized for WooCommerce or any other ecommerce categories. It's responsive and modern flat design.
- * Version:           1.4.5
+ * Version:           1.4.6
  * Author:            wpbean
  * Author URI:        https://wpbean.com/
  * License:           GPL-2.0+
@@ -69,13 +69,18 @@ function wpb_wmca_free_plugin_init(){
 	add_filter( 'plugin_action_links_' . plugin_basename(__FILE__), 'wpb_wmca_plugin_actions' );
 
 	register_deactivation_hook( plugin_basename( __FILE__ ), 'wpb_wmca_lite_plugin_deactivation' );
-	add_action( 'admin_notices', 'wpb_wmca_pro_discount_admin_notice' );
+	//add_action( 'admin_notices', 'wpb_wmca_pro_discount_admin_notice' );
 	add_action( 'admin_init', 'wpb_wmca_pro_discount_admin_notice_dismissed' );
 	add_action( 'wp_dashboard_setup', 'wpb_wmca_add_dashboard_widgets' );
 
 	require_once dirname( __FILE__ ) . '/inc/wpb-scripts.php';
 	require_once dirname( __FILE__ ) . '/inc/wpb-wmca-functions.php';
 	require_once dirname( __FILE__ ) . '/inc/wpb-wmca-shortcodes.php';
+
+	if( is_admin() ) {
+		require_once dirname( __FILE__ ) . '/inc/admin/class.black-friday-discount.php';
+		new WPB_WMCA_Black_Friday_Discount();
+	}
 
 	if ( did_action( 'elementor/loaded' ) ) {
 		require_once dirname( __FILE__ ) . '/elementor/wpb-wmca-elementor.php';
