@@ -3,7 +3,7 @@
  * Plugin Name:       WPB Accordion Menu or Category
  * Plugin URI:        https://wpbean.com/downloads/wpb-accordion-menu-category-pro/
  * Description:       WPB Accordion Menu or Category Plugin allow you to show WordPress menu or any category accordion with submenu / subcategory support. Specially optimized for WooCommerce or any other ecommerce categories. It's responsive and modern flat design.
- * Version:           1.4.6
+ * Version:           1.4.7
  * Author:            wpbean
  * Author URI:        https://wpbean.com/
  * License:           GPL-2.0+
