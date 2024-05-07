@@ -1,9 +1,9 @@
 === WPB Accordion Menu - Elementor Accordion Menu - WooCommerce Category Accordion ===
 Contributors: wpbean, imranwpb
-Tags: accordion menu, category menu, woocommerce accordion, Accordion, navigation, hamburger, woocommerce accordion menu, category accordion, elementor collapse menu, collapsible menu, multi level accordion
+Tags: accordion menu, category menu, woocommerce accordion, woocommerce menu, sidebar menu
 Requires at least: 5.0
-Tested up to: 6.4.1
-Stable tag: 1.4.7
+Tested up to: 6.5.3
+Stable tag: 1.4.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -302,5 +302,7 @@ Our accordion menu can have as many levels as you'd like.
 = version 1.4.7 =
 * Cyber Monday notice added.
 
+= version 1.4.8 =
+* Discount notice removed.
 
 == Upgrade notice ==
