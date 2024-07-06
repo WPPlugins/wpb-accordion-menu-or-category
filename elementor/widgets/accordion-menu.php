@@ -4,7 +4,9 @@ namespace WpbWMCAFree\Widgets;
 use Elementor\Widget_Base;
 use Elementor\Controls_Manager;
 
-if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
 
 /**
  * Elementor WPB Advanced FAQ
@@ -38,7 +40,7 @@ class Wpb_Accordion_Menu extends Widget_Base {
 	 * @return string Widget title.
 	 */
 	public function get_title() {
-		return esc_html__( 'WPB Accordion Menu', 'wpb-accordion-menu-or-category' );
+		return esc_html__( 'WPB Accordion Menu [Deprecated]', 'wpb-accordion-menu-or-category' );
 	}
 
 	/**
@@ -69,7 +71,7 @@ class Wpb_Accordion_Menu extends Widget_Base {
 	 * @return array Widget categories.
 	 */
 	public function get_categories() {
-		return [ 'general' ];
+		return array( 'general' );
 	}
 
 	/**
@@ -88,24 +90,22 @@ class Wpb_Accordion_Menu extends Widget_Base {
 	}
 
 	/**
-     * Get post type taxonomies
-     */
+	 * Get post type taxonomies
+	 */
+	private function get_all_menus() {
 
-    private function get_all_menus() {
+		$options = array( '' => 'Select a menu' );
+		$menus   = get_terms( 'nav_menu' );
 
-        $options 	= array( '' => 'Select a menu' );
-        $menus 		= get_terms('nav_menu');
+		if ( ! empty( $menus ) ) {
 
-        if ( ! empty( $menus ) ) {
+			foreach ( $menus as $menu ) {
+				$options[ $menu->slug ] = $menu->slug;
+			}
+		}
 
-	        foreach ( $menus as $menu ) {
-	            $options[$menu->slug] = $menu->slug;
-	        }
-    	}
-
-        return $options;
-    }
-
+		return $options;
+	}
 
 	/**
 	 * Register the widget controls.
@@ -119,39 +119,39 @@ class Wpb_Accordion_Menu extends Widget_Base {
 	protected function register_controls() {
 		$this->start_controls_section(
 			'section_content',
-			[
+			array(
 				'label' => esc_html__( 'Content', 'wpb-accordion-menu-or-category' ),
-			]
+			)
 		);
 
 		$this->add_control(
 			'title',
-			[
+			array(
 				'label' => esc_html__( 'Title', 'wpb-accordion-menu-or-category' ),
 				'type'  => Controls_Manager::TEXT,
-			]
+			)
 		);
 
 		$this->add_control(
-            'menu',
-            [
-                'label'     => esc_html__( 'Select a menu', 'wpb-accordion-menu-or-category' ),
-                'type'      => Controls_Manager::SELECT,
-                'options'   => $this->get_all_menus(),
-                'default'	=> ''
-            ]
-        );
+			'menu',
+			array(
+				'label'   => esc_html__( 'Select a menu', 'wpb-accordion-menu-or-category' ),
+				'type'    => Controls_Manager::SELECT,
+				'options' => $this->get_all_menus(),
+				'default' => '',
+			)
+		);
 
-        $this->add_control(
+		$this->add_control(
 			'accordion',
-			[
-				'label' 		=> esc_html__( 'Close Previously Opened Accordion Item', 'wpb-accordion-menu-or-category' ),
-				'type' 			=> \Elementor\Controls_Manager::SWITCHER,
-				'label_on' 		=> esc_html__( 'Yes', 'wpb-accordion-menu-or-category' ),
-				'label_off' 	=> esc_html__( 'No', 'wpb-accordion-menu-or-category' ),
-				'return_value' 	=> 'yes',
-				'default' 		=> 'yes',
-			]
+			array(
+				'label'        => esc_html__( 'Close Previously Opened Accordion Item', 'wpb-accordion-menu-or-category' ),
+				'type'         => \Elementor\Controls_Manager::SWITCHER,
+				'label_on'     => esc_html__( 'Yes', 'wpb-accordion-menu-or-category' ),
+				'label_off'    => esc_html__( 'No', 'wpb-accordion-menu-or-category' ),
+				'return_value' => 'yes',
+				'default'      => 'yes',
+			)
 		);
 
 		$this->end_controls_section();
@@ -172,15 +172,15 @@ class Wpb_Accordion_Menu extends Widget_Base {
 		?>
 
 			<div class="wpb-wmca-elementor-widget">
-				<?php 
-					if( $settings['title'] ){
-						printf( '<h3>%s</h3>', esc_html( $settings['title'] ) );
-					}
+				<?php
+				if ( $settings['title'] ) {
+					printf( '<h3>%s</h3>', esc_html( $settings['title'] ) );
+				}
 
-					echo do_shortcode( '[wpb_menu_accordion menu="'. $settings['menu'] .'" accordion="'. $settings['accordion'] .'"]' );
+					echo do_shortcode( '[wpb_menu_accordion menu="' . $settings['menu'] . '" accordion="' . $settings['accordion'] . '"]' );
 				?>
 			</div>
 
 		<?php
-	}	
+	}
 }

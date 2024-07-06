@@ -40,7 +40,7 @@
 	 * @param $ The jQuery alias
 	 */ 
 
-	var WpbCategoryMenuAccordion = function( $scope, $test ) {
+	var WPB_Accordion_Menu_Elementor = function( $scope, $test ) {
 
 		var $_accordion_wrapper = $scope.find(".wpb_category_n_menu_accordion");
 
@@ -79,8 +79,9 @@
 
 	// Run this code under Elementor.
 	$( window ).on( 'elementor/frontend/init', function() {
-		elementorFrontend.hooks.addAction( 'frontend/element_ready/wpb-accordion-categories.default', WpbCategoryMenuAccordion );
-		elementorFrontend.hooks.addAction( 'frontend/element_ready/wpb-accordion-menu.default', WpbCategoryMenuAccordion );
+		elementorFrontend.hooks.addAction( 'frontend/element_ready/wpb-accordion-categories.default', WPB_Accordion_Menu_Elementor );
+		elementorFrontend.hooks.addAction( 'frontend/element_ready/wpb-accordion-menu.default', WPB_Accordion_Menu_Elementor );
+		elementorFrontend.hooks.addAction( 'frontend/element_ready/wpb-accordion-menu-or-category-pro.default', WPB_Accordion_Menu_Elementor );
 	});
 
 }(jQuery)); 
