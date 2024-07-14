@@ -53,7 +53,7 @@ class WPB_WMCA_Elementor_Widgets {
 	public function widget_scripts() {
 		wp_register_script( 'wpb_wmca_jquery_cookie', plugins_url( '../assets/js/jquery.cookie.js', __FILE__ ), array( 'jquery' ), '1.4.1', true );
 		wp_register_script( 'wpb_wmca_accordion_script', plugins_url( '../assets/js/jquery.navgoco.min.js', __FILE__ ), array( 'jquery' ), '1.0', true );
-		wp_register_script( 'wpb_wmca_accordion_init', plugins_url( '../assets/js/accordion-init.js', __FILE__ ), array( 'jquery' ), '1.0', true );
+		wp_register_script( 'wpb_wmca_accordion_init', plugins_url( '../assets/js/accordion-init.js', __FILE__ ), array( 'jquery', 'wpb_wmca_accordion_script' ), '1.0', true );
 	}
 
 	/**

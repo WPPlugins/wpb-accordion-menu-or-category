@@ -3,7 +3,7 @@ Contributors: wpbean, imranwpb
 Tags: accordion menu, vertical menu, menu, woocommerce menu, sidebar menu
 Requires at least: 5.0
 Tested up to: 6.6
-Stable tag: 1.5
+Stable tag: 1.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -386,5 +386,8 @@ Our accordion menu can have as many levels as you'd like.
 * Introduced new classic widget.
 * Uses of the earlier shortcodes are discouraged.
 * WordPress coding standards PHPCS was tested.
+
+= version 1.6 =
+* All the scripts moved to the footer.
 
 == Upgrade notice ==

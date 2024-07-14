@@ -3,7 +3,7 @@
  * Plugin Name:       WPB Accordion Menu or Category
  * Plugin URI:        https://wpbean.com/downloads/wpb-accordion-menu-category-pro/
  * Description:       You may display the WordPress menu or any categories in a nice accordion with submenu and subcategory support by using the WPB Accordion Menu or Category Plugin. For WooCommerce websites, it can be really helpful.
- * Version:           1.5
+ * Version:           1.6
  * Author:            wpbean
  * Author URI:        https://wpbean.com/
  * License:           GPL-2.0+
@@ -27,7 +27,7 @@ final class WpBean_Accordion_Menu {
 	 *
 	 * @var string
 	 */
-	public $version = '1.5';
+	public $version = '1.6';
 
 	/**
 	 * Instance
@@ -160,10 +160,10 @@ final class WpBean_Accordion_Menu {
 	public function enqueue_scripts() {
 		$cookie = apply_filters( 'wpb_wmca_jquery_cookie', true );
 		if ( true === $cookie ) {
-			wp_enqueue_script( 'wpb_wmca_jquery_cookie', plugins_url( 'assets/js/jquery.cookie.js', __FILE__ ), array( 'jquery' ), '1.0', false );
+			wp_enqueue_script( 'wpb_wmca_jquery_cookie', plugins_url( 'assets/js/jquery.cookie.js', __FILE__ ), array( 'jquery' ), '1.0', true );
 		}
-		wp_enqueue_script( 'wpb_wmca_accordion_script', plugins_url( 'assets/js/jquery.navgoco.min.js', __FILE__ ), array( 'jquery' ), '1.0', false );
-		wp_enqueue_script( 'wpb_wmca_accordion_init', plugins_url( 'assets/js/accordion-init.js', __FILE__ ), array( 'jquery' ), '1.0', true );
+		wp_enqueue_script( 'wpb_wmca_accordion_script', plugins_url( 'assets/js/jquery.navgoco.min.js', __FILE__ ), array( 'jquery' ), '1.0', true );
+		wp_enqueue_script( 'wpb_wmca_accordion_init', plugins_url( 'assets/js/accordion-init.js', __FILE__ ), array( 'jquery', 'wpb_wmca_accordion_script' ), '1.0', true );
 		wp_enqueue_style( 'wpb_wmca_accordion_style', plugins_url( 'assets/css/wpb_wmca_style.css', __FILE__ ), '', '1.0' );
 	}
 
