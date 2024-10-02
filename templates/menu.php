@@ -24,7 +24,7 @@ $default_options = array(
 	'link_before'     => '',
 	'link_after'      => '',
 	'items_wrap'      => '<ul id="%1$s" class="%2$s">%3$s</ul>',
-	'depth'           => ( $menu_depth ? $menu_depth : 0 ),
+	'depth'           => intval( $menu_depth ? $menu_depth : 0 ),
 );
 
 $options = apply_filters( 'wpb_wcma_wp_nav_menu_args', $default_options );

@@ -2,12 +2,12 @@
 Contributors: wpbean, imranwpb
 Tags: accordion menu, vertical menu, menu, woocommerce menu, sidebar menu
 Requires at least: 5.0
-Tested up to: 6.6
-Stable tag: 1.6
+Tested up to: 6.6.2
+Stable tag: 1.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-WPB Accordion Menu is a responsive collapse vertical sidebar menu for WordPress. Create nice accordions with the WordPress menu, categories & posts.
+WPB Accordion Menu is a responsive collapse vertical sidebar menu for WordPress. WooCommerce category menu, collapsible categories, collapsible menu.
 
 == Description ==
 
@@ -53,14 +53,14 @@ WPB Accordion menu is responsive over all types of devices. Nowadays, people bro
 
 With the help of this accordion menu plugin you can easily create the following WordPress responsive menus:
 
-* Divi accordion menu 
-* Off canvas WordPress menu 
-* WordPress hamburger menu 
-* WordPress sidebar menu
-* WordPress vertical menu
-* Elementor accordion menu 
-* WooCommerce sidebar menu
-* WooCommerce accordion category menu
+* Divi accordion menu.
+* Off canvas WordPress menu.
+* WordPress hamburger menu.
+* WordPress sidebar menu.
+* WordPress vertical menu.
+* Elementor accordion menu.
+* WooCommerce sidebar menu.
+* WooCommerce accordion category menu.
 * WooCommerce collapsible categories list and many more!
 
 <strong>⭐️ WooCommerce Category Menu</strong>
@@ -208,6 +208,11 @@ The inclusion of FontAwesome and Themify icon libraries offers a wide range of i
 * GeneratePress
 * Blocksy
 * Hestia
+* Tove
+* Raft
+* Neve FSE
+
+### Best fit for FSE Themes.
 
 ### Tested with the Following Page Builders
 
@@ -229,7 +234,6 @@ Please follow this link to see our [online documentation](https://docs.wpbean.co
 * Active the plugin.
 
 * Use shortcode to show your menu or categories accordion.
-
 
 
 == Frequently asked questions ==
@@ -389,5 +393,8 @@ Our accordion menu can have as many levels as you'd like.
 
 = version 1.6 =
 * All the scripts moved to the footer.
+
+= version 1.7 =
+* WordPress 6.6 depth issue fixed.
 
 == Upgrade notice ==
