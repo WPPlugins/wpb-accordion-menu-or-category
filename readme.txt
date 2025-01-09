@@ -3,7 +3,7 @@ Contributors: wpbean, imranwpb
 Tags: accordion menu, vertical menu, menu, woocommerce menu, sidebar menu
 Requires at least: 5.0
 Tested up to: 6.7.1
-Stable tag: 1.7.2
+Stable tag: 1.7.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ An <strong>accordion menu</strong> (also called <strong>sidebar menu</strong>) c
 
 If you're looking for a WordPress accordion menu, accordion categories or off canvas WordPress menu for your website, you've come to the right place. That’s exactly what the <strong>WPB Accordion Menu</strong> is built for.
 
-This accordion menu plugin is revolutionary for websites using WooCommerce and WordPress. It offers you a stunning, adaptable sidebar menu for content organization. For websites with a lot of menus and submenus or a lot of categories and subcategories, this WordPress accordion menu plugin is really useful.
+This accordion menu plugin is a game-changer for WordPress and WooCommerce sites. It provides you a sleek, responsive sidebar menu that organizes content beautifully. This WordPress accordion menu plugin is really handy for websites with lots of menus and submenus or a large number of categories and subcategories. 
 
 == Quick Links ==
 
@@ -238,11 +238,8 @@ Please follow this link to see our [online documentation](https://docs.wpbean.co
 
 == Frequently asked questions ==
 
-= Can the custom taxonomy items can be displayed in the accordion? =
+= Can the WooCommerce product categories be displayed in the accordion? =
 Almost any custom taxonomy items can be shown in this accordion. The taxonomy options are where you'll specify whether you want WooCommerce categories or tags. More information can be found in the manual's setup section.
-
-= Does it work with WooCommerce product categories? =
-Yes, it fully supports WooCommerce, enabling you to display product categories and tags in an accordion menu for enhanced store navigation.
 
 = Is it possible to use this plugin to make an Elementor collapse menu? =
 Of course you can. To display the menu and categories accordion on Elementor, we developed two special widgets.
@@ -250,26 +247,12 @@ Of course you can. To display the menu and categories accordion on Elementor, we
 = Does this plugin allow us to make a Divi accordion menu? =
 Our accordion menu shortcodes can be added to the Divi builder to make it visible.
 
-= How can I customize the styles of the accordion menu? =
-In the free version, basic customization is available, while the pro version offers advanced options, including background color, font styles, and more.
+= Where do I find the option to alter the color scheme? =
+The paid version provides full customization options for the background colors.
 
-= Does the plugin support multi-level accordion menus? =
-Absolutely! You can create multi-level accordion menus to display nested categories or menu structures with as many levels as you need.
+= How about a multi-level, accordion-style menu? =
+Our accordion menu can have as many levels as you'd like.
 
-= Is it possible to use custom icons for menu items? =
-Yes, the plugin allows you to use custom PNG icons or icons from libraries like FontAwesome and Themify to enhance the visual appearance of your accordion menus.
-
-= Can the accordion automatically open specific categories? =
-You can configure the plugin to automatically open the first-level parent category or keep the currently selected category open for better navigation continuity.
-
-= Is this plugin compatible with page builders like Elementor and Divi? =
-Yes, it provides dedicated widgets for Elementor and supports shortcode integration with Divi and other popular page builders like WPBakery and Beaver Builder.
-
-= Can I keep selected items expanded in the menu? =
-Yes, the plugin has a feature that allows selected sidebar or menu items to remain expanded, ensuring quick access to frequently used sections.
-
-= Can I display custom post types in the accordion menu? =
-Yes, the plugin supports displaying custom post types as child items within the accordion menu. This is useful for organizing and accessing various content types easily.
 
 == Screenshots ==
 1. WooCommerce product category accordion.
@@ -419,5 +402,8 @@ Yes, the plugin supports displaying custom post types as child items within the 
 
 = version 1.7.2 =
 * Discount page updated for Black Friday.
+
+= version 1.7.3 =
+* Tested with WordPress 6.7.1.
 
 == Upgrade notice ==
