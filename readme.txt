@@ -1,9 +1,9 @@
-=== WPB Accordion Menu - Responsive Collapse Vertical Sidebar Menu - WooCommerce Category Accordion ===
+=== WPB Accordion Menu - Collapse Vertical Sidebar Menu - WooCommerce Category Accordion ===
 Contributors: wpbean, imranwpb
 Tags: accordion menu, vertical menu, menu, woocommerce menu, sidebar menu
 Requires at least: 5.0
-Tested up to: 6.8.1
-Stable tag: 1.7.9
+Tested up to: 6.8.2
+Stable tag: 1.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -417,5 +417,8 @@ Our accordion menu can have as many levels as you'd like.
 
 = version 1.7.9 =
 * Fixed textdomain triggered too early issue.
+
+= version 1.8 =
+* Added available for hire notice.
 
 == Upgrade notice ==
