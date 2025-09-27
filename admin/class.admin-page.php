@@ -346,6 +346,15 @@ class WPBean_Accordion_Menu_Admin_Page
 			'sanitize_callback' => 'sanitize_text_field',
 		);
 
+		$fields['wpbean_accordion_menu_accordion_settings'][] = array(
+			'name'              => 'wpb_wmca_keyboard_accessibility',
+			'checkbox_label'    => esc_html__('Yes Please!', 'wpb-accordion-menu-or-category'),
+			'label'             => esc_html__('Keyboard Accessibility', 'wpb-accordion-menu-or-category'),
+			'desc'              => esc_html__('Accordion keyboard accessibility support.', 'wpb-accordion-menu-or-category'),
+			'type'              => 'checkbox',
+			'sanitize_callback' => 'sanitize_text_field',
+		);
+
 		/**
 		 * Style Options.
 		 */
