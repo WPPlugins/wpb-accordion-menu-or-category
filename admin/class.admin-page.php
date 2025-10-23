@@ -171,7 +171,7 @@ class WPBean_Accordion_Menu_Admin_Page
 		 */
 		$fields['wpbean_accordion_menu_data_settings'][] = array(
 			'name'              => 'wpb_wmca_data_socure',
-			'label'             => esc_html__('Data Socure', 'wpb-accordion-menu-or-category'),
+			'label'             => esc_html__('Data Source', 'wpb-accordion-menu-or-category'),
 			'desc'              => esc_html__('Choose the accordion type that you want.', 'wpb-accordion-menu-or-category'),
 			'type'              => 'select',
 			'size'              => 'wpbean-sb-select-buttons',

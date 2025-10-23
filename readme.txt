@@ -1,13 +1,13 @@
-=== WPB Accordion Menu - Collapse Vertical Sidebar Menu - WooCommerce Category Accordion ===
+=== WPB Accordion Menu - Collapsible Vertical Sidebar Menu - WooCommerce Category Accordion ===
 Contributors: wpbean, imranwpb
 Tags: accordion menu, vertical menu, menu, woocommerce menu, sidebar menu
 Requires at least: 5.0
-Tested up to: 6.8.2
-Stable tag: 1.8.1
+Tested up to: 6.8.3
+Stable tag: 1.8.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-WPB Accordion Menu is a collapsable vertical sidebar menu for WordPress. It can display WooCommerce product categories accordion and menu accordion.
+WPB Accordion Menu is a collapsible vertical sidebar menu for WordPress. It can display WooCommerce product categories and the menu accordion.
 
 == Description ==
 
@@ -426,5 +426,8 @@ Our accordion menu can have as many levels as you'd like.
 
 = version 1.8.1 =
 * Added Keyboard Accessibility feature.
+
+= version 1.8.2 =
+* Fixed some spelling issue.
 
 == Upgrade notice ==
