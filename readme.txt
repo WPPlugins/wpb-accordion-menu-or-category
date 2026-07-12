@@ -1,13 +1,13 @@
-=== WPB Accordion Menu - Collapsible Vertical Sidebar Menu - WooCommerce Category Accordion ===
+=== WPB Accordion Menu - Collapsible Vertical Sidebar Menu - WooCommerce Category Accordion - Mobile Menu ===
 Contributors: wpbean, imranwpb
-Tags: accordion menu, vertical menu, menu, woocommerce menu, sidebar menu
+Tags: accordion menu, vertical menu, menu, woocommerce menu, mobile menu
 Requires at least: 5.0
-Tested up to: 7.0
-Stable tag: 1.8.5
+Tested up to: 7.0.1
+Stable tag: 1.8.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Collapsible accordion sidebar menu for WordPress. Display WooCommerce product categories and navigation menus with ease.
+Accordion menu, responsive menu, mobile menu, and WooCommerce menu for WordPress. Create collapsible vertical navigation and category menus with ease.
 
 == Description ==
 
@@ -52,15 +52,15 @@ WPB Accordion menu is responsive across all types of devices. Nowadays, people b
 
 With the help of this accordion menu plugin, you can easily create the following WordPress responsive menus:
 
-* Divi accordion menu.
-* Off canvas WordPress menu.
-* WordPress hamburger menu.
-* WordPress sidebar menu.
-* WordPress vertical menu.
-* Elementor accordion menu.
-* WooCommerce sidebar menu.
-* WooCommerce accordion category menu.
-* WooCommerce collapsible categories list and many more!
+* Divi accordion menu
+* Off canvas WordPress menu
+* WordPress hamburger menu
+* WordPress sidebar menu
+* WordPress vertical menu
+* Elementor accordion menu
+* WooCommerce sidebar menu
+* WooCommerce accordion category menu
+* WooCommerce collapsible categories list and many more
 
 <strong>⭐️ WooCommerce Category Menu</strong>
 
@@ -70,11 +70,13 @@ Instead of displaying an overwhelming list of categories and subcategories, you 
 
 WooCommerce category menu by WPB Accordion Menu can lead to higher engagement and increased sales by simplifying navigation. Because customers are less likely to abandon their search out of frustration.
 
-<strong>⭐️ WooCommerce sidebar menu</strong>
+<strong>⭐️ WooCommerce Menu</strong>
 
-WooCommerce sidebar menu by WPB Accordion Menu can also optimize the navigation experience for WooCommerce stores. This feature transforms the sidebar into an organized, user-friendly sidebar menu. 
+Create a powerful <strong>WooCommerce Menu</strong> with WPB Accordion Menu and improve your store navigation. Display WooCommerce product categories in a clean accordion layout, allowing customers to expand and collapse categories with a single click.
 
-Here, the product categories are neatly displayed in expandable and collapsible sections. WooCommerce sidebar menu prevents the sidebar from becoming cluttered. This enhances the usability and functionality of the site. 
+You can also display products under their respective categories, making it easier for shoppers to browse your catalog directly from the menu. The accordion structure keeps your navigation organized, saves space, and delivers a smoother shopping experience on both desktop and mobile devices.
+
+Live Demo: [__Categories with Products Accordion Menu__](https://accordion.wpbean.com/categories-with-products/)
 
 <strong>⭐️ Elementor accordion menu</strong>
 
@@ -236,22 +238,74 @@ Please follow this link to view our [online documentation](https://docs.wpbean.c
 
 * Use the shortcode to display your menu or categories accordion.
 
-== Frequently asked questions ==
+== Frequently Asked Questions ==
+
+= Can I create a WooCommerce menu with this plugin? =
+
+Yes. WPB Accordion Menu lets you create a **WooCommerce menu** using your product categories. It's an excellent way to display your shop categories in a clean, collapsible navigation.
+
+= Does the plugin support a responsive menu for mobile devices? =
+
+Absolutely. The plugin is fully responsive and automatically adapts to different screen sizes, making it perfect as a **responsive menu** for desktops, tablets, and smartphones.
+
+= Can I use it as a mobile menu? =
+
+Yes. You can use WPB Accordion Menu as a **mobile menu** to provide a user-friendly navigation experience on phones and tablets. The accordion layout saves space while keeping navigation easy.
+
+= Can I display a product categories menu in WooCommerce? =
+
+Yes. You can easily create a **product categories menu** that automatically displays your WooCommerce product categories in an expandable accordion layout.
+
+= Can I build a vertical menu with this plugin? =
+
+Yes. WPB Accordion Menu is designed to create a clean **vertical menu** for WordPress navigation menus, WooCommerce product categories, blog categories, and custom taxonomies.
+
+= Is this plugin suitable for a sidebar menu? =
+
+Definitely. The plugin works great as a **sidebar menu** for blogs, business websites, online stores, documentation sites, and knowledge bases where space-efficient navigation is important.
+
+= Can I display WordPress pages and custom menus? =
+
+Yes. In addition to WooCommerce product categories, you can display WordPress navigation menus, pages, categories, custom post types, and custom taxonomies in a single accordion menu.
+
+= Does the plugin support unlimited accordion menus? =
+
+Yes. You can create and display unlimited accordion menus throughout your website using widgets, shortcodes, or Gutenberg blocks, each with its own settings.
+
+= Will the menu match my website on mobile devices? =
+
+Yes. The generated accordion menu is fully responsive and optimized for touch devices, providing a smooth navigation experience on both desktop and mobile screens.
+
+= Does the plugin work with any WordPress theme? =
+
+Yes. WPB Accordion Menu is designed to work with most well-coded WordPress themes and is compatible with popular page builders and WooCommerce.
 
 = Can the WooCommerce product categories be displayed in the accordion? =
 Almost any custom taxonomy items can be shown in this accordion. The taxonomy options are where you'll specify whether you want WooCommerce categories or tags. More information can be found in the manual's setup section.
 
 = Is it possible to use this plugin to make an Elementor collapse menu? =
+
 Of course you can. To display the menu and categories accordion on Elementor, we developed two special widgets.
 
 = Does this plugin allow us to make a Divi accordion menu? =
+
 Our accordion menu shortcodes can be added to the Divi builder to make it visible.
 
 = Where do I find the option to alter the color scheme? =
+
 The paid version provides full customization options for the background colors.
 
 = How about a multi-level, accordion-style menu? =
+
 Our accordion menu can have as many levels as you'd like.
+
+= Can I create a vertical dropdown menu with this plugin? =
+
+Yes. WPB Accordion Menu can be used to create a **vertical dropdown menu** for WordPress navigation menus, WooCommerce product categories, pages, and custom taxonomies. The expandable accordion layout provides a clean, space-saving navigation experience.
+
+= Does the plugin include a FAQ accordion feature? =
+
+A built-in **FAQ accordion** feature is currently under development and is planned for a future release. While it's not available yet, we're actively working on adding an easy way to create responsive FAQ sections using the same fast and lightweight accordion engine.
 
 
 == Screenshots ==
@@ -438,5 +492,8 @@ Our accordion menu can have as many levels as you'd like.
 
 = version 1.8.5 =
 * Small admin layout issue fixed.
+
+= version 1.8.6 =
+* Block title updated.
 
 == Upgrade notice ==
